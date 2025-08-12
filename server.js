@@ -16,7 +16,7 @@ const httpServer = createServer(app);
 
 const io = new Server(httpServer,{
     cors: {
-        origin: 'http://localhost:5173',
+        origin: 'https://whatsapp-frontend-b1g1.onrender.com',
         methods: ["GET", "POST"],
         credentials: true
     }
@@ -96,7 +96,7 @@ const connect = async ()=>{
 }
 
 app.use(cors({
-    origin:'http://localhost:5173',
+    origin:'https://whatsapp-frontend-b1g1.onrender.com',
     methods:["GET", "PUT", "POST", "DELETE"],
     allowedHeaders: ['Content-Type', 'Access-Control-Allow-Credentials','Authorization'],
     credentials: true,

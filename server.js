@@ -11,6 +11,7 @@ import Message from './models/Message.js';
 
 const app=express();
 dotenv.config();
+app.use(cors());
 
 const httpServer = createServer(app);
 
